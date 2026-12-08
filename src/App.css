@@ -4,7 +4,6 @@ body,
     height: 100%;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
@@ -19,10 +18,19 @@ body {
     width: 700px;
     height: 400px;
     gap: 20px;
-    grid-template-columns: 1fr 1fr;
+    
+    grid-template-columns: repeat(2, 1fr);
     grid-template-rows: 1fr 200px 1fr;
+
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-sizing: border-box;
 }
 
-.item {
-    background-color: #DAA520;
-}
+    .container > * {
+        background-color: #DAA520;
+        box-sizing: border-box;
+        width: 100%;
+        height: 100%;
+    }
